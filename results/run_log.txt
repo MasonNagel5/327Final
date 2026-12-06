@@ -1,0 +1,12 @@
+command: python cpa_sim.py
+python: 3.13.18 (Linux x86_64)
+master seed: 327
+trials per cell: 2000
+setups: rand8, rand16, rand32, counter, counter_restart
+q values: 1, 10, 50, 100, 500, 1000, 10000
+message length: 16 bytes, key length: 32 bytes
+PRF: HMAC-SHA256(key, r as 8 bytes) truncated to 16 bytes
+workers: 2
+timestamp: 2026-12-05 17:49:06 PST
+runtime: 208.0 s
+cells with predicted value inside 95% CI: 35 of 35
